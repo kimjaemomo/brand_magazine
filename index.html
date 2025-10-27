@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>혼술의 완성, 마지막 2%를 찾아서</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Pretendard Font CDN -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <style>
+        /* 기본 폰트 설정 (랜딩페이지와 동일) */
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background-color: #111827; /* bg-gray-900 */
+            color: #d1d5db; /* text-gray-300 */
+        }
+        /* 헤딩은 약간 더 밝게 (랜딩페이지와 동일) */
+        h1, h2, h3 {
+           color: #f9fafb; /* text-gray-50 */
+           font-weight: 700;
+        }
+        /* 링크 스타일 (랜딩페이지와 동일) */
+        a {
+            color: #fca5a5; /* text-red-300 */
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: #ef4444; /* text-red-500 */
+        }
+        /* 커스텀 색상 변수 (랜딩페이지와 동일) */
+        :root {
+            --brand-red: #E52A33;
+        }
+        .text-brand-red { color: var(--brand-red); }
+        .bg-brand-red { background-color: var(--brand-red); }
+        .border-brand-red { border-color: var(--brand-red); }
+
+        /* 본문 가독성 스타일 (블로그 글에 맞게 조정) */
+        .prose p, .prose li {
+            color: #d1d5db; /* text-gray-300 */
+            font-size: 1.125rem; /* text-lg */
+            line-height: 1.75; /* leading-relaxed */
+        }
+        .prose strong {
+            color: #f9fafb; /* text-gray-50 */
+        }
+        .prose h2 { /* 스타일 재정의 */
+            margin-top: 3rem; /* mt-12 */
+            margin-bottom: 1.5rem; /* mb-6 */
+            padding-left: 1rem; /* pl-4 */
+            border-left-width: 4px;
+            border-color: var(--brand-red);
+            font-size: 1.875rem; /* text-3xl */
+            line-height: 2.25rem; /* leading-9 */
+        }
+        .prose img {
+             border-radius: 0.5rem; /* rounded-lg */
+             box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.15); /* 어두운 배경에 맞는 그림자 */
+             margin-top: 2rem; /* my-8 */
+             margin-bottom: 2rem; /* my-8 */
+        }
+        /* BAB 구조 주석 스타일 (눈에 띄지 않게) */
+        .bab-comment {
+            display: inline-block; /* 줄바꿈 방지 */
+            margin-left: 0.25rem;
+            color: #4b5563; /* text-gray-600 */
+            font-size: 0.875rem; /* text-sm */
+            font-style: italic;
+        }
+         /* CTA 버튼 스타일 */
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header (랜딩페이지 스타일 적용) -->
+    <header class="bg-black bg-opacity-50 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-700">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- 로고 영역 -->
+             <a href="#" class="text-xl font-bold tracking-wider text-white">
+                <span class="text-brand-red">새우깡</span> 페어링 LAB <span class="text-sm font-normal text-gray-400 ml-1">매거진</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="#" class="text-gray-300 hover:text-white">LAB 홈</a>
+                <a href="#" class="text-gray-300 hover:text-white">페어링 가이드</a>
+                <a href="#" class="text-white font-semibold border-b-2 border-brand-red pb-1">매거진</a>
+                <a href="#" class="text-gray-300 hover:text-white">라인업</a>
+            </nav>
+            <!-- Mobile Menu Button Placeholder -->
+            <button class="md:hidden text-gray-300">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12 md:py-16">
+        <article class="max-w-3xl mx-auto bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg border border-gray-700">
+
+            <!-- Title -->
+            <header class="mb-8 md:mb-12 border-b border-gray-700 pb-6">
+                <h1 class="text-3xl md:text-4xl font-bold leading-tight mb-3">혼술의 완성, 마지막 2%를 찾아서</h1>
+                <p class="text-gray-400 text-sm">발행일: 2025년 10월 27일 | 에디터: Pairing LAB</p>
+            </header>
+
+            <!-- Content Section -->
+            <section class="prose lg:prose-lg max-w-none">
+                <p>오늘 하루, 정말 정신없었죠? 지하철에 몸을 싣고 집으로 향하는 길, 벌써부터 머릿속엔 시원한 술 한 잔이 아른거릴지도 몰라요. 큰맘 먹고 사둔 위스키, 아니면 오늘따라 당기는 쌉싸름한 IPA 맥주. 고생한 나를 위해 준비한 소중한 보상의 시간이잖아요.</p>
+
+               
+                <img src="https://cdn.pixabay.com/photo/2016/11/29/08/44/bus-1868507_1280.jpg" alt="퇴근길 지하철 창밖을 보는 모습" class="w-full h-72 object-cover">
+
+                <p>그런데 막상 잔을 채우고 한 모금 넘기는데… 뭔가 허전해요. 분명 좋은 술인데, 기대했던 ‘바로 그 느낌’이 아니에요. 냉장고를 뒤져 대충 꺼낸 과자나 배달 음식 남은 건 술맛을 해치기만 하고요. ‘아, 오늘도 뭔가 2% 부족하네.’ 혹시 이런 생각, 저만 하는 거 아니죠? <span class="bab-comment"></span></p>
+
+
+                <p>저도 그랬거든요. 퇴근 후 지친 몸을 이끌고 겨우 차린 혼술인데, 늘 그 ‘2%’ 때문에 만족스럽지 못했어요. 비싼 술을 사면 해결될까? 더 멋진 잔을 사면? 여러 시도 끝에 깨달았죠. 문제는 술이나 잔이 아니라, 바로 그 옆자리, ‘안주’였다는 걸요. 술과 안주의 궁합, 즉 ‘페어링’이 그날 밤의 만족도를 결정하는 마지막 열쇠였던 거예요. <span class="bab-comment"></span></p>
+
+               
+                <img src="https://cdn.pixabay.com/photo/2017/10/11/07/58/think-2840236_1280.jpg" alt="위스키와 안주를 앞에 두고 고민하는 모습" class="w-full h-72 object-cover">
+
+                <p>페어링, 너무 어렵게 생각할 필요 없어요. 복잡한 이론보다는 내 입맛에 귀 기울이는 게 중요하더라고요. 저 같은 경우는, 떫은맛이 도는 레드 와인에는 꾸덕한 치즈나 육포처럼 기름진 게 잘 어울렸고, 향긋한 에일 맥주에는 오히려 짭짤하면서 달콤한 스낵이 맥주 맛을 살려줬어요. 아, 스모키한 위스키에는 다크 초콜릿이 정말…! <span class="bab-comment"></span> 직접 부딪혀 보니 ‘아하!’하는 순간들이 찾아오더라고요. 요즘엔 트러플이나 고급 치즈를 넣은 프리미엄 스낵들도 많아져서, 예전처럼 어렵게 안주를 찾아 헤맬 필요도 없고요.</p>
+
+
+                <p>그렇게 조금씩 제 취향을 알아가다 보니, 어느새 저만의 ‘완벽한 한 잔’을 완성하게 됐어요. 별거 아닌 것 같지만, 술과 안주가 입안에서 완벽한 조화를 이루는 그 순간! 하루의 피로가 녹아내리고, 온전히 나에게 집중하는 충만한 만족감을 느끼게 되죠. 더 이상 ‘2% 부족함’은 없어요. 평범했던 혼술이 정말 근사한 미식의 경험으로 바뀌는 마법이랄까요? <span class="bab-comment"></span></p>
+
+                <img src="https://m.health.chosun.com/site/data/img_dir/2021/01/28/2021012802252_0.jpg" alt="만족스럽게 혼술을 즐기는 모습" class="w-full h-72 object-cover">
+
+                <p>우리의 밤은 소중하잖아요. 하루의 끝에서 마주하는 이 작은 순간들이 모여 내일의 에너지가 된다고 믿어요. 그러니 더 이상 아쉬움 속에 밤을 흘려보내지 마세요. 당신의 술잔 옆, 그 마지막 2%를 채워줄 완벽한 파트너를 찾는 여정을 시작해보는 건 어떨까요? <span class="bab-comment"></span></p>
+
+            </section>
+
+             <!-- Final Question (Original) -->
+            <div class="text-center mt-12 pt-8 border-t border-gray-700">
+                <p class="text-lg text-gray-400 font-semibold">오늘, 당신의 하루는 어떠셨나요?</p>
+            </div>
+
+        </article>
+    </main>
+
+    <!-- Footer (랜딩페이지 스타일 적용) -->
+    <footer class="bg-black border-t border-gray-800 mt-16 md:mt-24">
+        <div class="container mx-auto px-6 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+
+                <div class="md:col-span-5 lg:col-span-4">
+                    <h2 class="text-2xl font-bold tracking-wider mb-4 text-white">
+                        <span style="color: var(--brand-red);">새우깡</span> 페어링 LAB
+                    </h2>
+                    <p class="text-gray-400 mb-6">새로운 페어링 소식과 트렌드를 가장 먼저 받아보세요.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="이메일 주소 입력" class="w-full bg-gray-800 text-white px-4 py-3 rounded-l-md focus:outline-none focus:ring-2 focus:ring-red-500 border border-gray-700">
+                        <button type="submit" class="bg-red-600 text-white px-5 py-3 rounded-r-md font-semibold hover:bg-red-700 transition-colors">구독</button>
+                    </form>
+                    <p class="text-xs text-gray-500 mt-3">개인정보 처리방침에 동의하며 최신 소식을 수신합니다.</p>
+                </div>
+
+
+                <div class="hidden lg:block lg:col-span-1"></div>
+
+
+                <div class="md:col-span-7 lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="font-semibold text-white mb-4 tracking-wider">회사 소개</h3>
+                        <ul class="space-y-3 text-gray-400">
+                            <li><a href="#" class="hover:text-white transition-colors">LAB 소개</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">새우깡의 역사</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">채용</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">투자 정보</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-white mb-4 tracking-wider">고객 지원</h3>
+                        <ul class="space-y-3 text-gray-400">
+                            <li><a href="#" class="hover:text-white transition-colors">고객센터</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">배송 안내</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">교환 및 반품</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">자주 묻는 질문</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-white mb-4 tracking-wider">소셜 미디어</h3>
+                        <ul class="space-y-3 text-gray-400">
+                            <li class="flex items-center"><a href="#" class="hover:text-white transition-colors flex items-center"><i data-lucide="instagram" class="w-4 h-4 mr-2"></i> 인스타그램</a></li>
+                            <li class="flex items-center"><a href="#" class="hover:text-white transition-colors flex items-center"><i data-lucide="youtube" class="w-4 h-4 mr-2"></i> 유튜브</a></li>
+                            <li class="flex items-center"><a href="#" class="hover:text-white transition-colors flex items-center"><i data-lucide="facebook" class="w-4 h-4 mr-2"></i> 페이스북</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-16 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Saeukkang Pairing LAB. All Rights Reserved. 본 페이지는 정보 제공을 목적으로 제작되었습니다.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
+
